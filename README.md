@@ -17,7 +17,7 @@ Data Science student at the **University of Melbourne**. I build data pipelines 
 
 <p align="left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,r,c,java,mysql,sklearn,pytorch,latex,git,vscode,pycharm,arduino&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cr%2Cc%2Cjava%2Cmysql%2Csklearn%2Cpytorch%2Clatex%2Cgit%2Cvscode%2Cpycharm%2Carduino&theme=dark&perline=12">
     <img src="https://skillicons.dev/icons?i=py,r,c,java,mysql,sklearn,pytorch,latex,git,vscode,pycharm,arduino&theme=light&perline=12" alt="Python, R, C, Java, MySQL, scikit-learn, PyTorch, LaTeX, Git, VS Code, PyCharm, Arduino">
   </picture>
 </p>
